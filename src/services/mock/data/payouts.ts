@@ -1,0 +1,52 @@
+import type { Payout } from "@/types";
+
+export const mockPayouts: Payout[] = [
+  {
+    id: "payout_001",
+    sellerId: "seller_1",
+    amount: 500.0,
+    status: "completed",
+    paymentMethod: "PayPal",
+    paymentDetails: "seller@paypal.com",
+    requestedAt: "2024-11-01T10:00:00Z",
+    processedAt: "2024-11-03T14:00:00Z",
+  },
+  {
+    id: "payout_002",
+    sellerId: "seller_1",
+    amount: 350.0,
+    status: "completed",
+    paymentMethod: "Bank Transfer",
+    paymentDetails: "****1234",
+    requestedAt: "2024-11-15T09:00:00Z",
+    processedAt: "2024-11-18T11:00:00Z",
+  },
+  {
+    id: "payout_003",
+    sellerId: "seller_2",
+    amount: 200.0,
+    status: "processing",
+    paymentMethod: "PayPal",
+    paymentDetails: "digital@paypal.com",
+    requestedAt: "2024-12-01T08:00:00Z",
+  },
+  {
+    id: "payout_004",
+    sellerId: "seller_3",
+    amount: 1000.0,
+    status: "completed",
+    paymentMethod: "Crypto",
+    paymentDetails: "0x1234...5678",
+    requestedAt: "2024-11-20T12:00:00Z",
+    processedAt: "2024-11-21T10:00:00Z",
+  },
+  {
+    id: "payout_005",
+    sellerId: "seller_1",
+    amount: 250.0,
+    status: "pending",
+    paymentMethod: "PayPal",
+    paymentDetails: "seller@paypal.com",
+    requestedAt: "2024-12-02T15:00:00Z",
+  },
+];
